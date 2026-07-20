@@ -1,0 +1,51 @@
+body{
+    background: repeating-radial-gradient(black, rgb(16, 16, 97));
+}
+.mb-3{
+    border: 20px ridge gray;
+    width: 30%;
+    height: 420px;
+    font-size: 30px;
+    margin-top: 15%;
+    background-color: gray;
+    margin-left: 35%;
+}
+ /* .mb-3{
+    border: 20px ridge gray;
+    background-color: gray;
+    margin-top: 80%;
+    width: 100%;
+    margin-right: 500px;
+ } */
+.mb-3 label{
+    color: black;
+    background-color: gray; 
+    font-size: 20px;
+    margin: 12px;
+}
+.mb-3 input{
+    color: black;
+    margin: 12px;
+    font-size: 20px;
+    width: 90%;
+}
+.mb-3 button{
+    height: 30px;
+    width: 120px;
+    padding: 1px;
+    font-size: 19px;
+    background-color: rgb(28, 160, 203);
+    color: white;  
+}
+.block1{
+    color: red;
+    font-size: 20px;
+    margin: 15px;
+}
+
+.block2{
+    color: red;
+    font-size: 20px;
+    margin: 14px;
+}
+

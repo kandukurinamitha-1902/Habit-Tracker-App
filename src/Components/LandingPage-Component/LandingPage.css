@@ -1,0 +1,56 @@
+body{
+    font-size: 25px;
+    color: white;
+    background: repeating-radial-gradient(black, rgb(8, 8, 134) );
+}
+.box{
+    background: repeating-radial-gradient(black, rgb(23, 23, 141));
+}
+.box h1{
+    color: white;
+}
+.gird{
+    margin: 30px;
+}
+.block2 th{
+    padding: 10px;
+}
+.container{
+    margin-left: 80%;
+    padding-bottom: 20px ;
+}
+#header{
+    color: white;
+    font-size: large;
+    padding: 7px;
+}
+.h2Header{
+    padding-right: 57%;
+    margin: 20px;
+    color: white;
+}
+.block3{
+    display: flex;
+    border: 1px solid black
+    ;
+
+}
+.block{
+    border: 1px solid white;
+    margin: 20px;
+    padding: 20px;
+    background: -moz-radial-gradient(blue, black);
+    color: white;
+}
+.block p {
+    padding: 10px;
+}
+.block1 th{
+    padding: 10px;
+    color: white;
+}
+.btn{
+    color: white;
+    border: 1px solid white;
+}
+
